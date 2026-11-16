@@ -15,7 +15,7 @@ import (
 )
 
 func main() {
-	// log.Fatalf 会跳过 defer，所以资源释放必须放在 run 内部
+	//log.Fatalf 会跳过 defer，所以资源释放必须放在 run 内部
 	if err := run(); err != nil {
 		log.Fatalf("启动失败: %v", err)
 	}
